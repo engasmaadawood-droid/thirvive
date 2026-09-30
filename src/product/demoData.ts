@@ -1,0 +1,80 @@
+export const USER={name:"Asmaa Dawood",email:"asmaa@email.com",initials:"AD",memberSince:"2026"};
+export const BUSINESS={name:"Nile Bakehouse",initials:"NB",sector:"Food & Beverage",location:"Cairo, Egypt",description:"Premium packaged-food business expanding regional distribution."};
+export const INVESTOR_ORG={name:"ABC Capital",initials:"AC",location:"Cairo, Egypt",description:"Partners with growing businesses across food, manufacturing and regional expansion.",website:"abccapital.com",updated:"Sep 2026"};
+export const CASH_WEEKS=[186,173,158,146,132,88,94,106,117,109,121,128,142].map((s,i)=>({label:`W${i+1}`,safety:s*1000,expected:[198,191,184,179,171,151,165,174,182,179,188,197,205][i]*1000}));
+export const CASH_MONTHS=[151,181,169,183,176,195,202,214,208,225,231,247].map((v,i)=>({label:["Oct","Nov","Dec","Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep"][i],expected:v*1000,planning:[151,186,178,197,204,221,238,251,262,278,292,311][i]*1000}));
+export const RECOVERY_ITEMS=[
+{id:"r1",category:"Collect owed money",label:"Invoice #1042",customer:"Café Nile",amount:15000,detail:"18 days overdue · customer commitment mentioned in CRM note",confidence:"Confirmed"},
+{id:"r2",category:"Bill earned money",label:"Completed catering order",customer:"Lotus Events",amount:12000,detail:"Completed 11 Sep · no invoice linked",confidence:"Confirmed"},
+{id:"r3",category:"Secure required deposits",label:"Distribution launch deposit",customer:"Delta Stores",amount:16000,detail:"Deposit due before production slot is reserved",confidence:"Likely"}];
+export const PLAN_ITEMS=[
+{id:"p1",type:"Recovery",title:"Collect Café Nile invoice",impact:"+15,000 EGP",timing:"Within 14 days",dependency:"Customer payment"},
+{id:"p2",type:"Recovery",title:"Invoice completed Lotus Events work",impact:"+12,000 EGP",timing:"Invoice now",dependency:"Customer payment"},
+{id:"p3",type:"Protection",title:"Move packaging supplier payment by 10 days",impact:"+24,000 EGP timing relief",timing:"Before Week 6",dependency:"Supplier agreement"},
+{id:"p4",type:"Protection",title:"Delay non-critical display equipment",impact:"+18,000 EGP timing relief",timing:"Move beyond Week 8",dependency:"Owner decision"}];
+export const ACTIONS=[
+{id:"a1",title:"Payment reminder",target:"Café Nile · Invoice #1042",status:"Ready for approval",tool:"Email",amount:"15,000 EGP"},
+{id:"a2",title:"Create invoice draft",target:"Lotus Events · completed catering order",status:"Draft",tool:"Accounting draft",amount:"12,000 EGP"},
+{id:"a3",title:"Supplier timing request",target:"Delta Packaging",status:"Approved",tool:"Email",amount:"24,000 EGP timing"}];
+export const OUTCOMES=[
+{id:"o1",action:"Payment reminder",target:"Green Market",outcome:"Achieved",expected:"8,000 EGP",actual:"8,000 EGP paid",date:"24 Sep 2026"},
+{id:"o2",action:"Supplier timing request",target:"Cairo Packaging",outcome:"Partial",expected:"14-day extension",actual:"7-day extension",date:"22 Sep 2026"},
+{id:"o3",action:"Deposit request",target:"Delta Stores",outcome:"Waiting",expected:"10,000 EGP",actual:"No outcome yet",date:"20 Sep 2026"}];
+export const FINDINGS=[
+{sev:"Material",title:"Tax timing missing",impact:"Could affect Weeks 8–13. Amount/timing not invented.",action:"Add tax timing"},
+{sev:"Advisory",title:"Payroll needs review",impact:"Last confirmed 26 days ago. Required outflow stays in the path with a stale warning.",action:"Confirm payroll"},
+{sev:"Conflict",title:"Invoice #1042 conflict",impact:"QuickBooks 20,000 EGP vs manual 18,000 EGP.",action:"Resolve"}];
+export const PROFILE_FACTS=[
+{label:"Revenue range",value:"EGP 4M–5M / yr",source:"Owner-published · Aug 2026"},{label:"Growth",value:"+11% YoY",source:"Calculated · Aug 2026"},{label:"Operating geography",value:"Egypt · GCC distribution",source:"Owner-published · Sep 2026"}];
+export const BUSINESS_OPPS=[
+{id:"bo1",business:"Nile Bakehouse",title:"Strategic distribution partnership",relationship:"Commercial partnership",sector:"Food & Beverage",geo:"Egypt / GCC",status:"Open",description:"Seeking a distribution partner for premium packaged-food expansion across modern trade channels.",closing:"31 Oct 2026"},
+{id:"bo2",business:"Cairo Foods",title:"Co-manufacturing capacity partnership",relationship:"Strategic partnership",sector:"Food Manufacturing",geo:"Egypt",status:"Open",description:"Looking for a partner with certified spare production capacity.",closing:"15 Nov 2026"},
+{id:"bo3",business:"Delta Logistics",title:"Cold-chain distribution expansion",relationship:"Commercial partnership",sector:"Logistics",geo:"Egypt / GCC",status:"Open",description:"Seeking regional partners for temperature-controlled food and healthcare distribution.",closing:"28 Nov 2026"},
+{id:"bo4",business:"Alexandria Retail Group",title:"Private-label food supply partnership",relationship:"Commercial partnership",sector:"Retail",geo:"Egypt",status:"Open",description:"Looking for established manufacturers able to supply selected private-label grocery categories.",closing:"10 Dec 2026"},
+{id:"bo5",business:"Giza Fresh",title:"Modern-trade launch partnership",relationship:"Strategic partnership",sector:"Food & Beverage",geo:"Cairo, Egypt",status:"Open",description:"Seeking an experienced retail and distribution partner for a new chilled-food range.",closing:"18 Dec 2026"},
+{id:"bo6",business:"MENA Pack",title:"Regional packaging capacity partnership",relationship:"Strategic partnership",sector:"Manufacturing",geo:"Egypt / GCC",status:"Open",description:"Exploring production and distribution partnerships for food-grade packaging across the region.",closing:"05 Jan 2027"},
+{id:"bo7",business:"Lotus Foods",title:"Export market partner",relationship:"Commercial partnership",sector:"Food Manufacturing",geo:"MENA",status:"Open",description:"Seeking a partner with GCC market access for shelf-stable Egyptian food products.",closing:"12 Jan 2027"},
+{id:"bo8",business:"North Coast Supply",title:"Hospitality supply expansion",relationship:"Commercial partnership",sector:"Retail",geo:"Alexandria, Egypt",status:"Open",description:"Looking for food and beverage producers interested in hospitality distribution partnerships.",closing:"20 Jan 2027"},
+{id:"bo9",business:"Prime Distribution",title:"Last-mile retail network partnership",relationship:"Strategic partnership",sector:"Logistics",geo:"Cairo, Egypt",status:"Open",description:"Seeking brands and operators to expand an existing urban distribution network.",closing:"28 Jan 2027"},
+{id:"bo10",business:"Nile Manufacturing Co.",title:"Contract manufacturing collaboration",relationship:"Strategic partnership",sector:"Manufacturing",geo:"Giza, Egypt",status:"Open",description:"Exploring contract-manufacturing collaborations with growing consumer-product businesses.",closing:"10 Feb 2027"}
+];
+export const MANDATES=[
+{id:"m1",org:"ABC Capital",title:"Food Manufacturing Growth",relationship:"Investment / growth partnership",sector:"Food & Beverage",geo:"Egypt / MENA",stage:"Established / growth",status:"Open",range:"EGP 2M–8M",closing:"20 Nov 2026",description:"Established manufacturers planning regional expansion, with clear operating traction and a defined use of growth capital.",provide:"Growth partnership · regional network · manufacturing experience"},
+{id:"m2",org:"ABC Capital",title:"Regional Expansion Partnerships",relationship:"Strategic / commercial partnership",sector:"Manufacturing",geo:"GCC",stage:"Growth",status:"Open",range:"Relationship-dependent",closing:"15 Dec 2026",description:"Manufacturers seeking GCC market access, strategic distribution or operating partnerships.",provide:"Regional partner network · market-entry support"},
+{id:"m3",org:"Delta Growth Partners",title:"Owner-led Consumer Growth",relationship:"Strategic partnership",sector:"Retail",geo:"Egypt / MENA",stage:"Growth",status:"Open",range:"Relationship-dependent",closing:"22 Dec 2026",description:"Owner-led consumer businesses with repeat customers and a clear regional growth plan.",provide:"Commercial strategy · regional introductions · growth support"},
+{id:"m4",org:"Crescent Partners",title:"Logistics Scale-Up",relationship:"Investment / growth partnership",sector:"Logistics",geo:"Egypt / GCC",stage:"Established / growth",status:"Open",range:"EGP 3M–10M",closing:"08 Jan 2027",description:"Asset-light or specialized logistics operators expanding B2B service coverage.",provide:"Growth capital discussions · operating network · regional introductions"},
+{id:"m5",org:"Nile Strategic Partners",title:"Food Brand Partnerships",relationship:"Commercial partnership",sector:"Food & Beverage",geo:"Egypt",stage:"Established",status:"Open",range:"Relationship-dependent",closing:"18 Jan 2027",description:"Established food brands seeking structured commercial or distribution partnerships.",provide:"Retail network · channel partnerships · commercial support"},
+{id:"m6",org:"Horizon Opportunity Group",title:"Manufacturing Modernization",relationship:"Strategic partnership",sector:"Manufacturing",geo:"MENA",stage:"Growth",status:"Open",range:"Relationship-dependent",closing:"31 Jan 2027",description:"Manufacturers modernizing capacity, systems or distribution with measurable operating traction.",provide:"Operational partners · technology network · regional expansion support"}
+];
+export const MARKET_BUSINESSES=[
+{name:"Nile Bakehouse",sector:"Food & Beverage",location:"Cairo, Egypt",verified:true,description:"Premium packaged-food business expanding regional distribution.",revenue:"EGP 4M–5M / yr",growth:"+11% YoY",asOf:"Aug 2026",opportunity:"Strategic distribution partnership"},
+{name:"Cairo Foods",sector:"Food Manufacturing",location:"Giza, Egypt",verified:true,description:"Mid-sized food manufacturer with spare certified production capacity.",revenue:"EGP 7M–9M / yr",growth:"+8% YoY",asOf:"Sep 2026",opportunity:"Co-manufacturing capacity partnership"},
+{name:"Delta Logistics",sector:"Logistics",location:"Alexandria, Egypt",verified:false,description:"B2B cold-chain operator serving food and healthcare customers.",revenue:"EGP 6M–8M / yr",growth:"+14% YoY",asOf:"Sep 2026",opportunity:"Cold-chain distribution expansion"},
+{name:"Alexandria Retail Group",sector:"Retail",location:"Alexandria, Egypt",verified:true,description:"Regional retailer operating grocery and convenience locations across northern Egypt.",revenue:"EGP 12M–15M / yr",growth:"+9% YoY",asOf:"Sep 2026",opportunity:"Private-label food supply partnership"},
+{name:"Giza Fresh",sector:"Food & Beverage",location:"Giza, Egypt",verified:true,description:"Chilled-food producer preparing a modern-trade expansion across Greater Cairo.",revenue:"EGP 3M–4M / yr",growth:"+18% YoY",asOf:"Sep 2026",opportunity:"Modern-trade launch partnership"},
+{name:"MENA Pack",sector:"Manufacturing",location:"Cairo, Egypt",verified:true,description:"Food-grade packaging manufacturer expanding capacity for regional customers.",revenue:"EGP 9M–11M / yr",growth:"+12% YoY",asOf:"Aug 2026",opportunity:"Regional packaging capacity partnership"},
+{name:"Lotus Foods",sector:"Food Manufacturing",location:"Cairo, Egypt",verified:true,description:"Shelf-stable food producer with growing export demand and distributor relationships.",revenue:"EGP 5M–7M / yr",growth:"+16% YoY",asOf:"Sep 2026",opportunity:"Export market partner"},
+{name:"North Coast Supply",sector:"Retail",location:"Alexandria, Egypt",verified:false,description:"Hospitality-focused distributor serving hotels, restaurants and seasonal coastal operators.",revenue:"EGP 2M–3M / yr",growth:"+7% YoY",asOf:"Aug 2026",opportunity:"Hospitality supply expansion"},
+{name:"Prime Distribution",sector:"Logistics",location:"Cairo, Egypt",verified:true,description:"Urban B2B distribution network serving retailers and consumer brands.",revenue:"EGP 8M–10M / yr",growth:"+13% YoY",asOf:"Sep 2026",opportunity:"Last-mile retail network partnership"},
+{name:"Nile Manufacturing Co.",sector:"Manufacturing",location:"Giza, Egypt",verified:true,description:"Flexible contract manufacturer serving growing consumer-product businesses.",revenue:"EGP 10M–13M / yr",growth:"+10% YoY",asOf:"Sep 2026",opportunity:"Contract manufacturing collaboration"},
+{name:"Green Basket",sector:"Retail",location:"Cairo, Egypt",verified:true,description:"Specialty grocery operator focused on local producers and premium food categories.",revenue:"EGP 3M–5M / yr",growth:"+15% YoY",asOf:"Sep 2026",opportunity:""},
+{name:"Egypt Food Services",sector:"Food & Beverage",location:"Cairo, Egypt",verified:false,description:"B2B food-service supplier supporting restaurants, catering businesses and institutions.",revenue:"EGP 6M–7M / yr",growth:"+6% YoY",asOf:"Aug 2026",opportunity:""}
+];
+export const INVESTOR_ORGS=[
+{name:"ABC Capital",verified:true,location:"Cairo, Egypt",sectors:["Food & Beverage","Manufacturing","Retail"],interests:["Investment opportunities","Strategic partnerships","Commercial partnerships"],description:INVESTOR_ORG.description,updated:"Sep 2026",mandates:2},
+{name:"Delta Growth Partners",verified:true,location:"Dubai, UAE",sectors:["Retail","Logistics"],interests:["Strategic partnerships","Commercial partnerships"],description:"Works with owner-led regional businesses on expansion and commercial partnerships.",updated:"Sep 2026",mandates:1},
+{name:"Crescent Partners",verified:true,location:"Cairo, Egypt",sectors:["Logistics","Manufacturing"],interests:["Investment opportunities","Strategic partnerships"],description:"Partners with established operators pursuing disciplined regional growth.",updated:"Sep 2026",mandates:1},
+{name:"Nile Strategic Partners",verified:true,location:"Cairo, Egypt",sectors:["Food & Beverage","Retail"],interests:["Commercial partnerships","Strategic partnerships"],description:"Builds commercial partnerships between Egyptian businesses and regional channels.",updated:"Aug 2026",mandates:1},
+{name:"Horizon Opportunity Group",verified:false,location:"Dubai, UAE",sectors:["Manufacturing","Logistics"],interests:["Strategic partnerships","Other business opportunities"],description:"Explores operating and market-entry partnerships across MENA growth businesses.",updated:"Sep 2026",mandates:1},
+{name:"Alexandria Business Network",verified:true,location:"Alexandria, Egypt",sectors:["Food Manufacturing","Retail","Logistics"],interests:["Commercial partnerships","Other business opportunities"],description:"Connects established businesses with distribution, supply and regional partnership opportunities.",updated:"Sep 2026",mandates:0}
+];
+export const INBOX=[
+{id:"i1",type:"Proposal",from:"ABC Capital",person:"Omar Hassan",context:"Investment Director · representing ABC Capital",source:"Nile Bakehouse · Strategic distribution partnership",status:"New",version:"Opportunity v3"},
+{id:"i2",type:"Response",from:"Nile Bakehouse",person:"Asmaa Dawood",context:"Business owner · representing Nile Bakehouse",source:"ABC Capital · Food Manufacturing Growth",status:"Viewed",version:"Mandate v2"}];
+export const MESSAGES=[
+{id:1,author:"Omar Hassan",principal:"ABC Capital",text:"Thanks for sharing the distribution opportunity. We would like to understand the expansion plan and operating milestones in more detail.",time:"09:31"},
+{id:2,author:"Asmaa Dawood",principal:"Nile Bakehouse",text:"Happy to. I can share our controlled Business Snapshot so you can review approved operating evidence before our call.",time:"09:38"}];
+export const CONNECTIONS=[
+{name:"QuickBooks",type:"Accounting",status:"Connected",sync:"20 min ago",structured:"On",ai:"Off"},{name:"HubSpot",type:"CRM",status:"Connected",sync:"1 hr ago",structured:"On",ai:"Selected"},{name:"Google Drive",type:"Documents",status:"Connected",sync:"On demand",structured:"Selected evidence",ai:"Selected folders"}];
+export const MEMBERS=[
+{name:"Asmaa Dawood",email:"asmaa@email.com",assoc:"Verified",role:"Organization Admin"},{name:"Mariam Ali",email:"mariam@nilebakehouse.com",assoc:"Verified",role:"Marketplace Manager"},{name:"Youssef Nabil",email:"youssef@nilebakehouse.com",assoc:"Verified",role:"Viewer"}];

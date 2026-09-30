@@ -1,0 +1,10 @@
+{
+  "description": "Thirvive is a SaaS platform designed to enhance business productivity through streamlined project management and collaboration tools, tailored for teams and organizations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
